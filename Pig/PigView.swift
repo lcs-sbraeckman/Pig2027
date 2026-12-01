@@ -51,7 +51,7 @@ struct PigView: View {
     @State var dieSymbol: String = "questionmark.square.fill"
     
     // A message that tells the players what just happened.
-    @State var message: String = "Player 1 goes first. Click Roll to start."
+    @State var message: String = "Player 1 goes first. Select a game length, then click Roll to start."
     
     // Becomes true when somebody wins.
     @State var gameIsOver: Bool = false
@@ -174,7 +174,7 @@ struct PigView: View {
             
             Text(message)
                 .font(.headline)
-                .foregroundStyle(Color.secondary)
+                .foregroundStyle(Color.primary)
                 .multilineTextAlignment(.center)
                 .frame(minHeight: 44)
             
@@ -316,7 +316,7 @@ struct PigView: View {
         winningScore = 0
         lastRoll = 0
         dieSymbol = "questionmark.square.fill"
-        message = "Player 1 goes first. Click Roll to start."
+        message = "Player 1 goes first. Select a game length, then click Roll to start."
         winningScoreMessage = "Select a game length!"
     }
 }
